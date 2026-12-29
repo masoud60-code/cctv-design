@@ -1,0 +1,6 @@
+{
+  "name": "دیدنقشه — طراحی نقشه نظارت تصویری",
+  "description": "ابزار ساده و سریع رسم نقشه بازدید و جانمایی سیستم نظارت تصویری (دوربین مدار بسته) با محاسبه محدوده دید، نقاط کور و متراژ کابل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
